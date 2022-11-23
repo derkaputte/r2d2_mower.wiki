@@ -3,15 +3,6 @@ Welcome to the r2d2_mower wiki!
 here you´ll find first the source of knowledge... ;)
 
 
-<!doctype html>
-<html>
-  <head>
-    <title>Our Funky HTML Page</title>
-      <meta name="description" content="Our first page">
-      <meta name="keywords" content="html tutorial template">
-  </head>
-<body>
-
   <p>
     <a href="
     https://articulatedrobotics.xyz/
@@ -109,5 +100,3 @@ here you´ll find first the source of knowledge... ;)
     </a>
   </p>  
   
-</body>
-</html>
